@@ -6,7 +6,7 @@ Official repository for the EMNLP 2024 paper:
 Yida Mu, Mali Jin, Xingyi Song, and Nikolaos Aletras  
 *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP 2024)*
 
-[ACL Anthology](https://aclanthology.org/2024.emnlp-main.694/) | [arXiv](https://arxiv.org/abs/2410.03545)
+[ACL Anthology](https://aclanthology.org/2024.emnlp-main.694/)
 
 ## Overview
 
